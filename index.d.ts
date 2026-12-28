@@ -20,5 +20,5 @@ declare module "mix-css-color" {
     hexa: string
   }
 
-  export default function mix(c1: string, c2: string, percentage?: number): MixObject
+  export default function mix(c1: string, c2: string, percentage?: number): MixObject | null
 }
